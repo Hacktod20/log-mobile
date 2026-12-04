@@ -1,0 +1,11 @@
+<resources>
+    <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowSplashScreenBackground">@color/log_mist</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/log_splash_symbol</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/log_ink</item>
+        <item name="android:windowBackground">@color/log_mist</item>
+    </style>
+    <style name="NormalTheme" parent="@android:style/Theme.Light.NoTitleBar">
+        <item name="android:windowBackground">@color/log_mist</item>
+    </style>
+</resources>

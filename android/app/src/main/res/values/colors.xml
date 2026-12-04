@@ -1,0 +1,6 @@
+<resources>
+    <color name="log_ink">#111114</color>
+    <color name="log_paper">#FFFFFF</color>
+    <color name="log_mist">#F2F2F3</color>
+    <color name="log_blue">#4DA2FF</color>
+</resources>
