@@ -16,7 +16,6 @@ jobs:
   release:
     runs-on: ubuntu-latest
     env:
-      ANDROID_KEYSTORE_PATH: ${{ runner.temp }}/log-release.jks
       ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
       ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
       ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
@@ -49,6 +48,7 @@ jobs:
       - name: Restore Android signing key
         env:
           ANDROID_SIGNING_KEY_BASE64: ${{ secrets.ANDROID_SIGNING_KEY_BASE64 }}
+          ANDROID_KEYSTORE_PATH: ${{ runner.temp }}/log-release.jks
         run: |
           test -n "$ANDROID_SIGNING_KEY_BASE64" || {
             echo "Set ANDROID_SIGNING_KEY_BASE64 in repository Actions secrets."
@@ -70,6 +70,7 @@ jobs:
           RELEASE_REPOSITORY: ${{ github.repository }}
           RELEASE_TAG: ${{ github.ref_name }}
           BUILD_NUMBER: ${{ github.run_number }}
+          ANDROID_KEYSTORE_PATH: ${{ runner.temp }}/log-release.jks
         run: |
           VERSION="${RELEASE_TAG#v}"
           BUILD_CODE=$((1000 + BUILD_NUMBER))

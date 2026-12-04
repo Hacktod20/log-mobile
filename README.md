@@ -30,7 +30,7 @@ connection handshake. It does not pair devices or accept commands.
 
 ## Android releases
 
-The `Android release` workflow runs for semantic version tags such as `v1.1.0`.
+The `Android release` workflow runs for semantic version tags such as `v1.1.1`.
 Configure these repository Actions secrets before tagging:
 
 - `ANDROID_SIGNING_KEY_BASE64`: base64-encoded release keystore
